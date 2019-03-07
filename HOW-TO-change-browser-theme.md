@@ -16,7 +16,7 @@ You have to install or change it separately.
 Depending on your concrete browser vendor - it either supports browser themes from [Chrome Web Store] or has its own way to change browser theme and you need to search how to do so if it is not in this list:
 * Opera - theme can be switched to dark in the browser Settings > Appearance
 * Brave - supports [Chrome Web Store]
-* Yandex - color scheme can ba changed in the settings `browser://settings/interface`
+* Yandex - color scheme can be changed in the settings `browser://settings/interface`
 * UC - has its own [Themes Center](http://www.ucweb.com/desktop/wallpapers#/theme)
 
 ## Vivaldi
