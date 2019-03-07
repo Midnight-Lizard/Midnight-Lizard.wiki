@@ -1,4 +1,4 @@
-Choose you browser:
+# Choose you browser:
 1. [Chrome & Chromium](#chrome-and-chromium)
 2. [Firefox](#firefox)
 3. [Vivaldi](#vivaldi)
