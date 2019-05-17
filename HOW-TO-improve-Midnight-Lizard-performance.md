@@ -1,7 +1,7 @@
 On some heavy websites Midnight Lizard can cause significant performance slowdown.  
 Here's some actions you can take before deciding to remove it:
 1) Do not apply global changes when you have a lot of open tabs - Midnight Lizard will start processing them all at once!  
-Also if you have a lot of tabs with the same website - changes to this website settings also can cause a lag!
+Also if you have a lot of tabs with the same website - changes to this website settings can cause a lag as well!
 
 2) Do not apply multiple changes in a short amount of time (wait at least 10 seconds). When you have applied some changes that will affect not only the current active tab but also some other open tabs then if those other tabs cannot be closed just visiting them before applying next changes can help a lot.
 
