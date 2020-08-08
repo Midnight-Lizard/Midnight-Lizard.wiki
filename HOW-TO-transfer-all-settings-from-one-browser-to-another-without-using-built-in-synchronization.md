@@ -15,7 +15,7 @@ cp(`chrome.storage.sync.set(${sync});
 7) Go to "Console" tab, paste the code that was in clipboard and press Enter. This will override the existing settings!
 
 ### Firefox:
-1) Go to [about:debugging#/runtime/this-firefox](about:debugging#/runtime/this-firefox)
+1) Go to [`about:debugging#/runtime/this-firefox`](about:debugging#/runtime/this-firefox)
 2) Find Midnight Lizard and press Inspect
 3) Go to "Console" tab, paste the following code and press Enter:
 ```js
@@ -26,6 +26,6 @@ cp(`chrome.storage.sync.set(${sync});
     chrome.storage.local.set(${local});`);
 ```
 4) Now your clipboard contains all the settings. You can paste it somewhere to transfer to another machine.
-5) In another browser open [about:debugging#/runtime/this-firefox](about:debugging#/runtime/this-firefox)
+5) In another browser open [`about:debugging#/runtime/this-firefox`](about:debugging#/runtime/this-firefox)
 6) Find Midnight Lizard and press Inspect
 7) Go to "Console" tab, paste the code that was in clipboard and press Enter. This will override the existing settings!
